@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MarginDesk | Distribution planning</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main><nav><b>MarginDesk</b><span>Distribution planning</span></nav>
+<h1>Price your next delivery.</h1><p>Estimate monthly profit, break-even volume and unit economics for a distribution business.</p>
+<section><aside><h2>Monthly assumptions</h2><label>Purchase / unit · JOD<input type="number" id="cost" min="0" step="any" value="15.5"></label><label>Sale / unit · JOD<input type="number" id="price" min="0" step="any" value="21"></label><label>Delivery / unit · JOD<input type="number" id="ship" min="0" step="any" value="0.75"></label><label>Fixed costs · JOD<input type="number" id="fixed" min="0" step="any" value="180"></label><label>Units sold<input type="number" id="qty" min="0" step="any" value="80"></label><button id="csv">Download scenario CSV ↓</button><div role="alert" id="error"></div></aside>
+<article id="result" aria-live="polite"></article></section>
+<footer><span>Local processing · No uploads</span><span>MarginDesk / 1.0</span></footer></main></body></html>
